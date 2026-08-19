@@ -1,0 +1,4 @@
+.sc-signup-page { display:flex; align-items:center; justify-content:center; padding:3rem; }
+.sc-signup-card { max-width:720px; width:100%; padding:1.5rem; }
+.sc-signup-card h2 { margin:0 0 0.5rem 0 }
+.sc-signup-card p { margin:0 0 1rem 0; color:var(--text-secondary) }

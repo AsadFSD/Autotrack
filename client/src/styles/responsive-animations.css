@@ -1,0 +1,634 @@
+/* ============================================================
+   AutoTrack – Comprehensive Responsive & Animation Enhancements
+   ============================================================ */
+
+/* ────────────────────────────────────────────────────────── 
+   ENHANCED ANIMATIONS
+   ──────────────────────────────────────────────────────── */
+
+@keyframes smoothFadeIn { 
+  from { opacity: 0; } 
+  to { opacity: 1; } 
+}
+
+@keyframes smoothSlideUp { 
+  from { opacity: 0; transform: translateY(20px); } 
+  to { opacity: 1; transform: translateY(0); } 
+}
+
+@keyframes smoothSlideDown { 
+  from { opacity: 0; transform: translateY(-20px); } 
+  to { opacity: 1; transform: translateY(0); } 
+}
+
+@keyframes smoothSlideLeft { 
+  from { opacity: 0; transform: translateX(20px); } 
+  to { opacity: 1; transform: translateX(0); } 
+}
+
+@keyframes smoothSlideRight { 
+  from { opacity: 0; transform: translateX(-20px); } 
+  to { opacity: 1; transform: translateX(0); } 
+}
+
+@keyframes expandHeight {
+  from { height: 0; opacity: 0; }
+  to { height: auto; opacity: 1; }
+}
+
+@keyframes collapseHeight {
+  from { height: auto; opacity: 1; }
+  to { height: 0; opacity: 0; }
+}
+
+@keyframes floatIn {
+  0% { opacity: 0; transform: translateY(40px); }
+  50% { opacity: 1; }
+  100% { transform: translateY(0); }
+}
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(30, 64, 175, 0.7); }
+  50% { box-shadow: 0 0 0 10px rgba(30, 64, 175, 0); }
+}
+
+@keyframes shimmerLoad {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+@keyframes highlightFade {
+  0% { background-color: rgba(30, 64, 175, 0.2); }
+  100% { background-color: transparent; }
+}
+
+/* Staggered animation delays */
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
+
+/* ────────────────────────────────────────────────────────── 
+   ANIMATION UTILITY CLASSES
+   ──────────────────────────────────────────────────────── */
+
+.animate-smooth-fade-in { animation: smoothFadeIn 0.4s ease-out both; }
+.animate-smooth-slide-up { animation: smoothSlideUp 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both; }
+.animate-smooth-slide-down { animation: smoothSlideDown 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both; }
+.animate-smooth-slide-left { animation: smoothSlideLeft 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both; }
+.animate-smooth-slide-right { animation: smoothSlideRight 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both; }
+.animate-float-in { animation: floatIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.animate-glow { animation: glow 2s infinite; }
+
+/* ────────────────────────────────────────────────────────── 
+   FORM ANIMATIONS & RESPONSIVENESS
+   ──────────────────────────────────────────────────────── */
+
+.form-group {
+  margin-bottom: 1.5rem;
+  animation: smoothSlideUp 0.5s ease-out forwards;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-color: #e2e8f0;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: #1e40af;
+  box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.1);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .form-group {
+    margin-bottom: 1.25rem;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    font-size: 16px; /* Prevent mobile zoom */
+  }
+}
+
+/* ────────────────────────────────────────────────────────── 
+   TABLE ANIMATIONS & RESPONSIVENESS
+   ──────────────────────────────────────────────────────── */
+
+table {
+  animation: smoothSlideUp 0.6s ease-out;
+}
+
+tbody tr {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+tbody tr:hover {
+  background-color: #f8fafc;
+  transform: scale(1.01);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+tbody td {
+  animation: smoothFadeIn 0.4s ease-out;
+}
+
+@media (max-width: 768px) {
+  table {
+    font-size: 0.875rem;
+  }
+
+  tbody tr {
+    margin-bottom: 1rem;
+    display: block;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1rem;
+    animation: smoothSlideUp 0.5s ease-out;
+  }
+
+  thead {
+    display: none;
+  }
+
+  tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  tbody td::before {
+    content: attr(data-label);
+    font-weight: 700;
+    color: #475569;
+    min-width: 120px;
+  }
+
+  tbody td:last-child {
+    border-bottom: none;
+  }
+}
+
+/* ────────────────────────────────────────────────────────── 
+   LIST & GRID ANIMATIONS
+   ──────────────────────────────────────────────────────── */
+
+.list-item,
+.grid-item,
+.card {
+  animation: smoothSlideUp 0.5s ease-out both;
+}
+
+.list-item:nth-child(1) { animation-delay: 0.05s; }
+.list-item:nth-child(2) { animation-delay: 0.1s; }
+.list-item:nth-child(3) { animation-delay: 0.15s; }
+.list-item:nth-child(4) { animation-delay: 0.2s; }
+.list-item:nth-child(5) { animation-delay: 0.25s; }
+.list-item:nth-child(n+6) { animation-delay: 0.3s; }
+
+.grid-item:nth-child(1) { animation-delay: 0.05s; }
+.grid-item:nth-child(2) { animation-delay: 0.1s; }
+.grid-item:nth-child(3) { animation-delay: 0.15s; }
+.grid-item:nth-child(4) { animation-delay: 0.2s; }
+.grid-item:nth-child(5) { animation-delay: 0.25s; }
+.grid-item:nth-child(6) { animation-delay: 0.3s; }
+.grid-item:nth-child(n+7) { animation-delay: 0.35s; }
+
+/* ────────────────────────────────────────────────────────── 
+   BUTTON ANIMATIONS
+   ──────────────────────────────────────────────────────── */
+
+button,
+.btn,
+.button {
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+button:hover,
+.btn:hover,
+.button:hover {
+  transform: translateY(-2px);
+}
+
+button:active,
+.btn:active,
+.button:active {
+  transform: translateY(0);
+}
+
+button:disabled,
+.btn:disabled,
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Ripple effect for buttons */
+@media (hover: hover) {
+  button::before,
+  .btn::before,
+  .button::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+
+  button:active::before,
+  .btn:active::before,
+  .button:active::before {
+    animation: ripple 0.6s ease-out;
+  }
+}
+
+@keyframes ripple {
+  to {
+    width: 300px;
+    height: 300px;
+    opacity: 0;
+  }
+}
+
+/* ────────────────────────────────────────────────────────── 
+   SIDEBAR ANIMATIONS & RESPONSIVENESS
+   ──────────────────────────────────────────────────────── */
+
+.sidebar,
+[class*="sidebar"] {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: smoothSlideLeft 0.5s ease-out;
+}
+
+@media (max-width: 768px) {
+  .sidebar,
+  [class*="sidebar"] {
+    position: fixed;
+    left: -100%;
+    top: 0;
+    width: 80%;
+    max-width: 300px;
+    height: 100vh;
+    z-index: 900;
+    animation: none;
+  }
+
+  .sidebar.open,
+  [class*="sidebar"].open {
+    left: 0;
+    animation: smoothSlideLeft 0.4s ease-out;
+  }
+}
+
+@media (max-width: 480px) {
+  .sidebar,
+  [class*="sidebar"] {
+    width: 100%;
+  }
+}
+
+/* ────────────────────────────────────────────────────────── 
+   MODAL ANIMATIONS (ENHANCED)
+   ──────────────────────────────────────────────────────── */
+
+.modal-overlay {
+  animation: smoothFadeIn 0.3s ease-out;
+}
+
+.modal-content {
+  animation: smoothSlideUp 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@media (max-width: 640px) {
+  .modal-content {
+    max-height: 95vh;
+  }
+
+  .modal-sm { width: min(90vw, 350px); }
+  .modal-md { width: min(95vw, 550px); }
+  .modal-lg { width: min(95vw, 750px); }
+}
+
+/* ────────────────────────────────────────────────────────── 
+   NAVIGATION ANIMATIONS
+   ──────────────────────────────────────────────────────── */
+
+nav,
+.nav {
+  animation: smoothSlideDown 0.4s ease-out;
+}
+
+nav a,
+.nav a {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+nav a::after,
+.nav a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #1e40af;
+  transition: width 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+nav a:hover::after,
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* ────────────────────────────────────────────────────────── 
+   DROPDOWN ANIMATIONS
+   ──────────────────────────────────────────────────────── */
+
+.dropdown,
+[class*="dropdown"] {
+  animation: smoothSlideDown 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ────────────────────────────────────────────────────────── 
+   TOOLTIP ANIMATIONS
+   ──────────────────────────────────────────────────────── */
+
+.tooltip,
+[class*="tooltip"] {
+  animation: smoothSlideUp 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.tooltip.visible,
+[class*="tooltip"].visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ────────────────────────────────────────────────────────── 
+   RESPONSIVE TEXT & TYPOGRAPHY
+   ──────────────────────────────────────────────────────── */
+
+body {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  -webkit-hyphens: auto;
+  -moz-hyphens: auto;
+  hyphens: auto;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  animation: smoothSlideUp 0.5s ease-out;
+}
+
+p {
+  animation: smoothSlideUp 0.5s ease-out;
+  animation-delay: 0.1s;
+}
+
+/* ────────────────────────────────────────────────────────── 
+   INPUT & TEXTAREA ANIMATIONS
+   ──────────────────────────────────────────────────────── */
+
+input,
+textarea,
+select {
+  animation: smoothSlideUp 0.4s ease-out;
+}
+
+input::placeholder,
+textarea::placeholder {
+  transition: color 0.3s ease;
+}
+
+input:focus::placeholder,
+textarea:focus::placeholder {
+  color: transparent;
+}
+
+/* ────────────────────────────────────────────────────────── 
+   LOADING STATE ANIMATIONS
+   ──────────────────────────────────────────────────────── */
+
+.skeleton,
+.loading,
+[class*="loader"] {
+  animation: shimmerLoad 2s infinite;
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 0%,
+    #e0e0e0 50%,
+    #f0f0f0 100%
+  );
+  background-size: 200% 100%;
+}
+
+/* ────────────────────────────────────────────────────────── 
+   NOTIFICATION/TOAST ANIMATIONS
+   ──────────────────────────────────────────────────────── */
+
+.toast,
+.notification,
+.alert,
+[class*="toast"],
+[class*="notification"],
+[class*="alert"] {
+  animation: smoothSlideUp 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.toast.exit,
+.notification.exit,
+.alert.exit {
+  animation: smoothSlideDown 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) reverse;
+}
+
+/* ────────────────────────────────────────────────────────── 
+   RESPONSIVE SPACING
+   ──────────────────────────────────────────────────────── */
+
+@media (max-width: 1024px) {
+  body {
+    --space-2: 0.375rem;
+    --space-3: 0.5rem;
+    --space-4: 0.75rem;
+    --space-6: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    --space-2: 0.325rem;
+    --space-3: 0.5rem;
+    --space-4: 0.625rem;
+    --space-6: 0.875rem;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    --space-2: 0.25rem;
+    --space-3: 0.375rem;
+    --space-4: 0.5rem;
+    --space-6: 0.75rem;
+  }
+}
+
+/* ────────────────────────────────────────────────────────── 
+   FLEX & GRID RESPONSIVENESS
+   ──────────────────────────────────────────────────────── */
+
+.flex-col-mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.flex-row-mobile {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .flex-col-desktop {
+    flex-direction: column;
+  }
+
+  .grid-cols-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-cols-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-cols-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-cols-2,
+  .grid-cols-3,
+  .grid-cols-4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ────────────────────────────────────────────────────────── 
+   HIDDEN RESPONSIVE CLASSES
+   ──────────────────────────────────────────────────────── */
+
+.hide-mobile { display: none; }
+.hide-tablet { display: block; }
+.hide-desktop { display: block; }
+
+@media (min-width: 481px) {
+  .hide-mobile { display: block; }
+}
+
+@media (min-width: 769px) {
+  .hide-tablet { display: none; }
+}
+
+@media (max-width: 1024px) {
+  .hide-desktop { display: none; }
+}
+
+/* ────────────────────────────────────────────────────────── 
+   TRANSITION UTILITIES
+   ──────────────────────────────────────────────────────── */
+
+.transition-all-fast { transition: all 0.15s ease; }
+.transition-all-normal { transition: all 0.3s ease; }
+.transition-all-slow { transition: all 0.6s ease; }
+
+.duration-100 { transition-duration: 100ms; }
+.duration-200 { transition-duration: 200ms; }
+.duration-300 { transition-duration: 300ms; }
+.duration-500 { transition-duration: 500ms; }
+
+/* ────────────────────────────────────────────────────────── 
+   SCROLL BEHAVIOR
+   ──────────────────────────────────────────────────────── */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Smooth scroll on mobile too */
+@media (prefers-reduced-motion: no-preference) {
+  * {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Respect user's motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ────────────────────────────────────────────────────────── 
+   TOUCH DEVICE OPTIMIZATIONS
+   ──────────────────────────────────────────────────────── */
+
+@media (hover: none) and (pointer: coarse) {
+  /* Touch devices */
+  button,
+  .btn,
+  a {
+    padding: 0.75rem 1.25rem;
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  input,
+  textarea,
+  select {
+    padding: 1rem;
+    font-size: 16px;
+  }
+}
+
+/* ────────────────────────────────────────────────────────── 
+   PRINT STYLES
+   ──────────────────────────────────────────────────────── */
+
+@media print {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+}

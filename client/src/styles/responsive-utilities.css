@@ -1,0 +1,378 @@
+/* ============================================================
+   RESPONSIVE COMPONENT UTILITIES
+   Ready-to-use responsive utility classes
+   ============================================================ */
+
+/* ── SPACING UTILITIES ── */
+
+/* Mobile spacing */
+.p-mob-sm { padding: 0.5rem; }
+.p-mob-md { padding: 1rem; }
+.p-mob-lg { padding: 1.25rem; }
+.px-mob-sm { padding-left: 0.5rem; padding-right: 0.5rem; }
+.px-mob-md { padding-left: 1rem; padding-right: 1rem; }
+.py-mob-sm { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+.py-mob-md { padding-top: 1rem; padding-bottom: 1rem; }
+.m-mob-sm { margin: 0.5rem; }
+.m-mob-md { margin: 1rem; }
+.m-mob-lg { margin: 1.25rem; }
+
+/* Tablet spacing */
+@media (min-width: 768px) {
+  .p-tab-md { padding: 1.5rem; }
+  .p-tab-lg { padding: 2rem; }
+  .px-tab-md { padding-left: 1.5rem; padding-right: 1.5rem; }
+  .px-tab-lg { padding-left: 2rem; padding-right: 2rem; }
+  .py-tab-md { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+  .py-tab-lg { padding-top: 2rem; padding-bottom: 2rem; }
+  .m-tab-md { margin: 1.5rem; }
+  .m-tab-lg { margin: 2rem; }
+  .gap-tab-md { gap: 1.5rem; }
+  .gap-tab-lg { gap: 2rem; }
+}
+
+/* Desktop spacing */
+@media (min-width: 1024px) {
+  .p-desk-lg { padding: 2rem; }
+  .p-desk-xl { padding: 3rem; }
+  .px-desk-lg { padding-left: 2rem; padding-right: 2rem; }
+  .px-desk-xl { padding-left: 3rem; padding-right: 3rem; }
+  .m-desk-lg { margin: 2rem; }
+  .m-desk-xl { margin: 3rem; }
+  .gap-desk-lg { gap: 2rem; }
+  .gap-desk-xl { gap: 3rem; }
+}
+
+/* ── DISPLAY UTILITIES ── */
+
+/* Show/Hide by device */
+.show-mobile { display: block; }
+.show-tablet { display: none; }
+.show-desktop { display: none; }
+
+@media (min-width: 768px) {
+  .show-mobile { display: none; }
+  .show-tablet { display: block; }
+}
+
+@media (min-width: 1024px) {
+  .show-tablet { display: none; }
+  .show-desktop { display: block; }
+}
+
+/* Flex responsive */
+.flex-col-mobile { flex-direction: column; }
+.flex-row-tablet {
+  @media (min-width: 768px) { flex-direction: row; }
+}
+
+/* ── TYPOGRAPHY UTILITIES ── */
+
+.text-responsive-h1 {
+  font-size: clamp(1.5rem, 8vw, 3rem);
+  line-height: 1.2;
+}
+
+.text-responsive-h2 {
+  font-size: clamp(1.25rem, 6vw, 2.25rem);
+  line-height: 1.25;
+}
+
+.text-responsive-h3 {
+  font-size: clamp(1.1rem, 5vw, 1.875rem);
+  line-height: 1.3;
+}
+
+.text-responsive-base {
+  font-size: clamp(0.95rem, 2vw, 1rem);
+}
+
+.text-responsive-sm {
+  font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+}
+
+/* ── CONTAINER UTILITIES ── */
+
+.container-mobile { max-width: 100%; padding: 1rem; }
+.container-tablet { max-width: 100%; padding: 1.5rem; }
+.container-desktop { max-width: 1200px; margin: 0 auto; }
+
+@media (min-width: 768px) {
+  .container-tablet { max-width: 100%; padding: 1.5rem; }
+}
+
+@media (min-width: 1024px) {
+  .container-desktop { max-width: 1400px; }
+}
+
+@media (min-width: 1280px) {
+  .container-desktop { max-width: 1600px; }
+}
+
+/* ── GRID UTILITIES ── */
+
+.grid-cols-mobile { grid-template-columns: 1fr; }
+.grid-cols-2-tablet {
+  @media (min-width: 768px) { grid-template-columns: repeat(2, 1fr); }
+}
+.grid-cols-3-tablet {
+  @media (min-width: 768px) { grid-template-columns: repeat(3, 1fr); }
+}
+.grid-cols-4-desktop {
+  @media (min-width: 1024px) { grid-template-columns: repeat(4, 1fr); }
+}
+
+.gap-mobile { gap: 1rem; }
+@media (min-width: 768px) {
+  .gap-tablet { gap: 1.5rem; }
+}
+@media (min-width: 1024px) {
+  .gap-desktop { gap: 2rem; }
+}
+
+/* ── BUTTON UTILITIES ── */
+
+.btn-full-mobile {
+  width: 100%;
+  margin-bottom: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .btn-full-mobile {
+    width: auto;
+    margin-bottom: 0;
+  }
+}
+
+/* ── FORM UTILITIES ── */
+
+.form-group-mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .form-group-mobile {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 1rem;
+  }
+}
+
+.form-input-full {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .form-input-full {
+    width: auto;
+    flex: 1;
+  }
+}
+
+/* ── TABLE UTILITIES ── */
+
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-responsive table {
+  min-width: 100%;
+}
+
+/* Mobile-friendly table */
+.table-card {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .table-card {
+    display: table-row;
+  }
+}
+
+/* ── IMAGE UTILITIES ── */
+
+.img-responsive {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.img-thumbnail-mobile {
+  width: 40px;
+  height: 40px;
+}
+
+@media (min-width: 768px) {
+  .img-thumbnail-mobile {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* ── CARD UTILITIES ── */
+
+.card-mobile {
+  display: block;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+
+@media (min-width: 768px) {
+  .card-mobile {
+    margin-bottom: 1.5rem;
+    border-radius: 12px;
+  }
+}
+
+/* ── MODAL UTILITIES ── */
+
+.modal-mobile {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  border-radius: 16px 16px 0 0;
+  max-height: 80vh;
+}
+
+@media (min-width: 768px) {
+  .modal-mobile {
+    position: fixed;
+    inset: 0;
+    width: 90%;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 16px;
+    max-height: 85vh;
+  }
+}
+
+/* ── SIDEBAR UTILITIES ── */
+
+.sidebar-mobile {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 75vw;
+  max-width: 250px;
+  height: 100vh;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 100;
+}
+
+.sidebar-mobile.open {
+  transform: translateX(0);
+}
+
+@media (min-width: 1024px) {
+  .sidebar-mobile {
+    position: static;
+    width: 250px;
+    transform: translateX(0);
+  }
+}
+
+/* ── NAVBAR UTILITIES ── */
+
+.navbar-mobile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: white;
+}
+
+@media (min-width: 768px) {
+  .navbar-mobile {
+    padding: 1rem 1.5rem;
+  }
+}
+
+/* ── BREADCRUMB UTILITIES ── */
+
+.breadcrumb-mobile { font-size: 0.85rem; }
+@media (min-width: 768px) {
+  .breadcrumb-mobile { font-size: 0.95rem; }
+}
+
+/* ── LIST UTILITIES ── */
+
+.list-mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .list-mobile {
+    gap: 1rem;
+  }
+}
+
+/* ── BADGE UTILITIES ── */
+
+.badge-mobile {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .badge-mobile {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* ── TOUCH-FRIENDLY UTILITIES ── */
+
+@media (hover: none) and (pointer: coarse) {
+  .touch-target {
+    min-height: 48px;
+    min-width: 48px;
+  }
+
+  .touch-padding {
+    padding: 0.75rem;
+  }
+}
+
+/* ── ORIENTATION UTILITIES ── */
+
+@media (orientation: landscape) and (max-height: 600px) {
+  .hide-landscape {
+    display: none;
+  }
+
+  .landscape-compact {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* ── PRINT UTILITIES ── */
+
+@media print {
+  .hide-print {
+    display: none !important;
+  }
+
+  .show-print {
+    display: block !important;
+  }
+
+  .no-break {
+    page-break-inside: avoid;
+  }
+
+  .page-break {
+    page-break-after: always;
+  }
+}

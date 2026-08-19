@@ -1,0 +1,355 @@
+.card.profile-card{
+  max-width: 1400px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  text-align: left;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--bg-secondary);
+  width: 100%;
+}
+
+.card.profile-card h2,
+.card.profile-card h3{
+  margin: 1rem 0 1rem 0;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+.card.profile-card h3{
+  margin-top: 2rem;
+  font-size: 1rem;
+}
+
+.form-row{
+  display:flex;
+  flex-direction:column;
+  gap: 6px;
+  margin-bottom: 0.75rem;
+}
+
+.form-row label{
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.form-row input{
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  border: 1px solid var(--bg-secondary);
+  background: var(--elevated);
+  color: var(--text-primary);
+  outline: none;
+  transition: all 200ms ease;
+}
+
+.form-row input:focus{
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.1);
+}
+
+.form-row input[readonly]{
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  cursor: not-allowed;
+}
+
+.form-actions{
+  display:flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+.form-actions button{
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 200ms ease;
+}
+
+.form-actions button[disabled]{
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.form-actions button[type="submit"]{
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+.form-actions button[type="submit"]:hover:not([disabled]){
+  opacity: 0.9;
+}
+
+.form-actions button[type="button"]{
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--bg-secondary);
+}
+
+.form-actions button[type="button"]:hover{
+  background: var(--bg-secondary);
+}
+
+.muted{
+  margin-top: 0.75rem;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* Users table for admin */
+.table{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.75rem;
+}
+
+.table th, .table td{
+  text-align: left;
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.table th{
+  background: var(--bg-secondary);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.table tbody tr:hover{
+  background: var(--elevated);
+}
+
+.table input{
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--bg-secondary);
+  background: var(--elevated);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.table button{
+  padding: 6px 12px;
+  margin-right: 4px;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 200ms ease;
+}
+
+.table button:hover{
+  background: var(--accent);
+  color: white;
+}
+
+/* Time inputs */
+.form-row input[type="time"]{
+  font-size: 0.95rem;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--bg-secondary);
+  background: var(--elevated);
+  color: var(--text-primary);
+}
+
+.form-row input[type="time"]:focus{
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.1);
+}
+
+/* Checkbox styling */
+.form-row input[type="checkbox"]{
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--accent);
+}
+
+/* Status badge */
+.status-badge{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: var(--accent);
+  color: white;
+}
+
+.status-badge.open{
+  background: var(--success);
+}
+
+.status-badge.closed{
+  background: var(--danger);
+}
+
+/* Operating hours section */
+.operating-hours{
+  padding: 12px;
+  background: var(--bg-secondary);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  margin: 12px 0;
+}
+
+.operating-hours > label{
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+/* Service center header */
+.service-center-header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.service-center-header h3{
+  margin: 0;
+}
+
+.table thead th{
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.table tbody tr:hover{
+  background: var(--bg-secondary);
+}
+
+.table button{
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--bg-secondary);
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+
+.table button:hover{
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+/* Map modal button */
+.map-button {
+  padding: 10px 20px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  fontWeight: 600;
+  fontSize: 0.95rem;
+  transition: all 200ms ease;
+}
+
+.map-button:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.map-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Map modal overlay */
+.map-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.map-modal-content {
+  background: var(--surface);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 800px;
+  height: 90vh;
+  max-height: 600px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.map-modal-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--bg-secondary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.map-modal-header h3 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.map-modal-close {
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0 8px;
+  color: var(--text-secondary);
+  transition: color 200ms ease;
+}
+
+.map-modal-close:hover {
+  color: var(--text-primary);
+}
+
+.map-modal-body {
+  flex: 1;
+  overflow: hidden;
+}
+
+.map-modal-footer {
+  padding: 12px 20px;
+  border-top: 1px solid var(--bg-secondary);
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 640px){
+  .card.profile-card{ padding: 1rem; margin: 1rem; }
+  .form-actions{ flex-direction: column-reverse; align-items: stretch; }
+}

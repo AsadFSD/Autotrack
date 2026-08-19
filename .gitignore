@@ -1,0 +1,41 @@
+node_modules/
+.env
+dist/
+build/
+docs/
+database/
+
+# Local env files
+client/.env
+server/.env
+.env.local
+.env.*.local
+
+# Build outputs
+client/dist/
+server/dist/
+
+# Uploads and runtime artifacts
+uploads/
+server/uploads/
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Logs and caches
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.cache/
+.parcel-cache/
+.vite/
+
+# Deployment platform caches
+.vercel/
+.netlify/
+
+server/backups/

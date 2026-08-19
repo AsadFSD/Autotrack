@@ -1,0 +1,60 @@
+.trust-score-display {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.trust-score-display svg {
+  transition: transform 0.3s ease;
+}
+
+.trust-score-display:hover svg {
+  transform: rotate(-90deg) scale(1.05);
+}
+
+/* Trust score breakdown tooltip */
+.trust-score-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.trust-score-metric {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.trust-score-metric:last-child {
+  border-bottom: none;
+}
+
+.metric-label {
+  font-size: 0.875rem;
+  color: #475569;
+  font-weight: 500;
+}
+
+.metric-value {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* Category color coding */
+.trust-score-green {
+  color: #059669;
+}
+
+.trust-score-yellow {
+  color: #d97706;
+}
+
+.trust-score-red {
+  color: #dc2626;
+}

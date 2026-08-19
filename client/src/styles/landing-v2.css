@@ -1,0 +1,29 @@
+/* AutoTrack landing refinements */
+:root {
+  --landing-surface: rgba(255,255,255,0.8);
+  --landing-border: rgba(148, 163, 184, 0.18);
+}
+
+.rounded-3xl { border-radius: 24px; }
+.hero-gradient { background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%); }
+.shadow-xl { box-shadow: 0 20px 40px rgba(30,64,175,0.06); }
+.sparkle-badge { background: var(--landing-surface); backdrop-filter: blur(6px); border-radius: 999px; padding: 6px 10px; border: 1px solid var(--landing-border); }
+
+/* make inputs visually consistent */
+input[type="text"], input[type="email"], input[type="tel"], select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+/* responsive tweaks */
+@media (max-width: 768px){
+  .rounded-3xl { border-radius: 16px; }
+}
+
+/* Small utility for hero dotted background patterns to avoid Tailwind arbitrary classes */
+.hero-dot-grid {
+  background-image: radial-gradient(circle, color-mix(in srgb, var(--accent) 60%, transparent) 1px, transparent 1px);
+  background-size: 16px 16px;
+  opacity: 0.12;
+}

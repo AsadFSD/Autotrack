@@ -1,0 +1,152 @@
+/* Shared element overrides */
+select, textarea {
+  width: 100%; padding: 0.6rem 0.9rem;
+  border: 1.5px solid var(--bg-secondary);
+  border-radius: var(--border-radius-input);
+  background: var(--surface); color: var(--text-primary);
+  font-size: var(--text-sm); font-family: var(--font-sans);
+  transition: border-color var(--animation-duration) ease;
+}
+select:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(30,64,175,.1); }
+textarea { resize: vertical; min-height: 90px; }
+
+/* input[type=checkbox] */
+input[type=checkbox] { accent-color: var(--accent); width: 16px; height: 16px; cursor: pointer; }
+.checkbox-group { display: flex; align-items: center; gap: var(--space-2); cursor: pointer; font-size: var(--text-sm); }
+
+/* Input wrapper */
+.input-wrapper { display: flex; flex-direction: column; gap: 4px; width: 100%; }
+.input-label   { font-size: var(--text-sm); font-weight: 500; color: var(--text-secondary); }
+.input-error-message { font-size: var(--text-xs); color: var(--danger); }
+
+/* Role selector */
+.role-selector { display: flex; flex-direction: column; gap: var(--space-2); }
+
+/* Form Rows – Mobile First Responsive */
+.form-row { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 1.5rem;
+  animation: slideUp 0.4s ease-out;
+}
+
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+/* Alert Messages – Animated */
+.error-message {
+  padding: 1rem; 
+  margin: 1rem 0;
+  background: rgba(220, 38, 38, 0.1); 
+  color: var(--danger);
+  border-radius: var(--border-radius-input);
+  font-size: var(--text-sm); 
+  font-weight: 500;
+  border-left: 4px solid var(--danger);
+  animation: slideDown 0.3s ease-out;
+  transition: all 0.3s ease;
+}
+
+.success-message {
+  padding: 1rem; 
+  margin: 1rem 0;
+  background: rgba(5, 150, 105, 0.1); 
+  color: var(--success);
+  border-radius: var(--border-radius-input);
+  font-size: var(--text-sm); 
+  font-weight: 500;
+  border-left: 4px solid var(--success);
+  animation: slideDown 0.3s ease-out;
+  transition: all 0.3s ease;
+}
+
+.info-message {
+  padding: 1rem; 
+  margin: 1rem 0;
+  background: rgba(2, 132, 199, 0.1); 
+  color: var(--info);
+  border-radius: var(--border-radius-input);
+  font-size: var(--text-sm); 
+  font-weight: 500;
+  border-left: 4px solid var(--info);
+  animation: slideDown 0.3s ease-out;
+  transition: all 0.3s ease;
+}
+
+.warning-message {
+  padding: 1rem; 
+  margin: 1rem 0;
+  background: rgba(217, 119, 6, 0.1); 
+  color: var(--warning);
+  border-radius: var(--border-radius-input);
+  font-size: var(--text-sm); 
+  font-weight: 500;
+  border-left: 4px solid var(--warning);
+  animation: slideDown 0.3s ease-out;
+  transition: all 0.3s ease;
+}
+/* ============================================================
+   Transfer Vehicle Steps (Responsive & Dark Mode Safe)
+   ============================================================ */
+.transfer-step-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  align-items: center;
+  justify-content: center;
+  margin: var(--space-6) 0;
+}
+
+.transfer-step-box {
+  flex: 1 1 200px;
+  min-width: 200px;
+  background: var(--bg-secondary);
+  padding: var(--space-4);
+  border-radius: var(--border-radius-card);
+  text-align: center;
+  border: 1px solid var(--bg-secondary);
+  transition: transform var(--animation-duration) ease, box-shadow var(--animation-duration) ease;
+}
+
+.transfer-step-box:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.transfer-step-box h4 {
+  color: var(--text-primary);
+  margin-top: 0;
+  margin-bottom: var(--space-2);
+  font-size: var(--text-base);
+}
+
+.transfer-step-box p {
+  color: var(--text-primary);
+  margin: var(--space-1) 0;
+}
+
+.transfer-arrow {
+  font-size: 1.5rem;
+  color: var(--accent);
+  transition: transform 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ✅ Mobile Optimization: Stack vertically and rotate arrow to point down */
+@media (max-width: 600px) {
+  .transfer-step-grid {
+    flex-direction: column;
+  }
+  .transfer-arrow {
+    transform: rotate(90deg); /* Points the arrow down on mobile */
+  }
+  .transfer-step-box {
+    width: 100%;
+  }
+}

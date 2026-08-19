@@ -1,0 +1,6 @@
+{
+  "name": "AutoTrack",
+  "description": "Vehicle maintenance and service history management system for vehicle owners, service centers, and administrators.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,156 @@
+
+:root {
+  /* --- AUTOTRACK DESIGN TOKENS (Phase 1) --- */
+  /* Brand (Primary / Accent) — aligned with OlaDoc-inspired palette */
+  --brand-primary    : #2563EB;   /* Primary Blue */
+  --brand-accent     : #3B82F6;   /* Accent Blue (lighter) */
+  --brand-secondary  : #094E7A;   /* Deep secondary for data-dense UIs */
+
+  /* Semantic aliases */
+  --accent           : var(--brand-primary);
+  --accent-2         : var(--brand-accent);
+  --highlight        : #06b6d4;
+
+  /* Backgrounds / canvas */
+  --bg-canvas        : #F8FAFC;   /* page background canvas */
+  --bg-primary       : var(--bg-canvas);
+  --bg-secondary     : #EEF2F6;   /* softer panels */
+  --surface          : #FFFFFF;   /* card surfaces */
+  --elevated         : #F1F9FF;   /* subtle elevated surface */
+  --wave-1           : #dbeafe;
+  --wave-2           : #e0e7ff;
+
+  /* Text hierarchy */
+  --text-primary     : #0F172A;   /* Deep slate for headings */
+  --text-secondary   : #475569;   /* muted slate for body */
+  --muted            : #64748b;
+
+  /* Status colors (semantic) */
+  --success          : #10B981;   /* Emerald success */
+  --warning          : #F59E0B;
+  --danger           : #EF4444;
+  --info             : #2563EB;
+
+  /* Overdue highlight */
+  --overdue-bg       : #fef2f2;
+  --overdue-border   : #fca5a5;
+  --overdue-text     : #991b1b;
+
+  /* Spacing scale */
+  --space-1          : 0.25rem;
+  --space-2          : 0.5rem;
+  --space-3          : 0.75rem;
+  --space-4          : 1rem;
+  --space-6          : 1.5rem;
+  --space-8          : 2rem;
+  --space-12         : 3rem;
+
+  /* Radii (consistent rounded containers) */
+  --radius-sm        : 8px;
+  --radius-md        : 12px;
+  --radius-lg        : 16px;
+  --radius-xl        : 24px;   /* rounded-3xl */
+  --radius-xxl       : 32px;   /* large panels */
+
+  /* Component radii aliases */
+  --border-radius-card   : var(--radius-xl);
+  --border-radius-button : 12px;
+  --border-radius-input  : 10px;
+
+  /* Shadows (light but perceptible) */
+  --shadow-xs : 0 1px 2px rgba(2,6,23,0.04);
+  --shadow-sm : 0 6px 18px rgba(15,23,42,0.04);
+  --shadow-md : 0 12px 34px rgba(15,23,42,0.06);
+  --shadow-lg : 0 20px 60px rgba(15,23,42,0.08);
+
+  /* Motion */
+  --motion-fast: 160ms;
+  --motion-base: 280ms;
+  --motion-slow: 420ms;
+
+  /* Typography tokens */
+  --font-heading : 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  --font-body    : 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+
+  --text-xs    : 0.75rem;
+  --text-sm    : 0.875rem;
+  --text-base  : 1rem;
+  --text-lg    : 1.125rem;
+  --text-xl    : 1.25rem;
+  --text-2xl   : 1.5rem;
+  --text-3xl   : 1.875rem;
+
+  /* Transitions */
+  --animation-duration : 220ms;
+  --animation-timing   : ease;
+
+  /* Overdue highlight */
+  --overdue-bg       : #fef2f2;
+  --overdue-border   : #fca5a5;
+  --overdue-text     : #991b1b;
+
+  /* Spacing scale */
+  --space-1          : 0.25rem;
+  --space-2          : 0.5rem;
+  --space-3          : 0.75rem;
+  --space-4          : 1rem;
+  --space-6          : 1.5rem;
+  --space-8          : 2rem;
+  --space-12         : 3rem;
+
+  /* Radii */
+  --border-radius-card   : 16px;
+  --border-radius-button : 10px;
+  --border-radius-input  : 8px;
+
+  /* Shadows */
+  --shadow-sm : 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md : 0 4px 12px rgba(0,0,0,0.10);
+  --shadow-lg : 0 8px 28px rgba(0,0,0,0.13);
+
+  /* Transitions */
+  --animation-duration : 220ms;
+  --animation-timing   : ease;
+
+  /* Typography */
+  --font-sans  : 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono  : 'Fira Code', 'Cascadia Code', monospace;
+  --text-xs    : 0.75rem;
+  --text-sm    : 0.875rem;
+  --text-base  : 1rem;
+  --text-lg    : 1.125rem;
+  --text-xl    : 1.25rem;
+  --text-2xl   : 1.5rem;
+  --text-3xl   : 1.875rem;
+}
+
+/* Dark mode (supports both .dark and .theme-dark) */
+.dark,
+.theme-dark,
+html.dark {
+  --brand-primary  : #60a5fa;
+  --brand-secondary: #38bdf8;
+  --brand-accent   : #a78bfa;
+  --accent         : var(--brand-primary);
+  --accent-2       : var(--brand-accent);
+  --highlight      : #818cf8;
+
+  --bg-primary     : #0f172a;
+  --bg-secondary   : #1e293b;
+  --surface        : #1e293b;
+  --elevated       : #0f172a;
+  --wave-1         : #1e3a5f;
+  --wave-2         : #1e2d5f;
+
+  --text-primary   : #e2e8f0;
+  --text-secondary : #94a3b8;
+  --muted          : #64748b;
+
+  --overdue-bg     : #7f1d1d;
+  --overdue-border : #991b1b;
+  --overdue-text   : #fca5a5;
+
+  --shadow-sm : 0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md : 0 4px 12px rgba(0,0,0,0.5);
+  --shadow-lg : 0 8px 28px rgba(0,0,0,0.6);
+}

@@ -1,0 +1,59 @@
+@keyframes fadeIn    { from { opacity:0 } to { opacity:1 } }
+@keyframes slideUp   { from { opacity:0; transform:translateY(16px) } to { opacity:1; transform:translateY(0) } }
+@keyframes slideDown { from { opacity:0; transform:translateY(-16px) } to { opacity:1; transform:translateY(0) } }
+@keyframes slideLeft { from { opacity:0; transform:translateX(16px) } to { opacity:1; transform:translateX(0) } }
+@keyframes slideRight{ from { opacity:0; transform:translateX(-16px) } to { opacity:1; transform:translateX(0) } }
+@keyframes scaleIn   { from { opacity:0; transform:scale(.95) } to { opacity:1; transform:scale(1) } }
+@keyframes spin      { to { transform:rotate(360deg) } }
+@keyframes waveShift { 0%,100%{background-position:0% 50%} 50%{background-position:100% 50%} }
+@keyframes pulse     { 0%,100%{opacity:1} 50%{opacity:.5} }
+@keyframes btn-pop   { 0%{transform:scale(.96)} 60%{transform:scale(1.04)} 100%{transform:scale(1)} }
+@keyframes bounce    { 0%, 100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+@keyframes shimmer   { 0%{background-position:-1000px 0} 100%{background-position:1000px 0} }
+@keyframes popIn     { 0%{opacity:0;transform:scale(0.3)} 70%{opacity:1;transform:scale(1.05)} 100%{transform:scale(1)} }
+@keyframes wiggle    { 0%, 100%{transform:rotate(0deg)} 25%{transform:rotate(-1deg)} 75%{transform:rotate(1deg)} }
+
+.animate-fade     { animation: fadeIn  var(--animation-duration) ease both; }
+.animate-fade-up  { animation: slideUp 320ms cubic-bezier(.2,.9,.3,1) both; }
+.animate-fade-down{ animation: slideDown 320ms cubic-bezier(.2,.9,.3,1) both; }
+.animate-fade-left{ animation: slideLeft 320ms cubic-bezier(.2,.9,.3,1) both; }
+.animate-fade-right{animation: slideRight 320ms cubic-bezier(.2,.9,.3,1) both; }
+.animate-scale    { animation: scaleIn 320ms cubic-bezier(.2,.9,.3,1) both; }
+.animate-pulse    { animation: pulse 2s ease infinite; }
+.animate-bounce   { animation: bounce 0.6s ease infinite; }
+.animate-pop-in   { animation: popIn 400ms cubic-bezier(.34,1.56,.64,1) both; }
+.animate-wiggle   { animation: wiggle 0.5s ease-in-out; }
+
+.slide-up { animation: slideUp var(--animation-duration) ease; }
+
+/* Scroll reveal – used by LandingPage */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.6s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+[data-reveal].revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Smooth transition helpers */
+.transition-smooth {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.transition-fast {
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.transition-slow {
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Mobile touch feedback */
+@media (hover: none) and (pointer: coarse) {
+  .mobile-tap { 
+    transition: transform 0.2s ease, background 0.2s ease;
+  }
+  .mobile-tap:active {
+    transform: scale(0.97);
+  }
+}
